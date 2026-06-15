@@ -1,0 +1,2 @@
+This is a leftover file from a previous build run.
+It should be cleaned up by clean_outfolder.
